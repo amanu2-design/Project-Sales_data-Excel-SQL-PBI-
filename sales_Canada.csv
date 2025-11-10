@@ -1,4 +1,4 @@
-transaction_id,date,country,product_id,product_name,category,crice_per_unit,quantity_purchased,cost_price,discount_applied,payment_method,customer_age_group,customer_gender,store_location,sales_rep
+transaction_id,date_,country,product_id,product_name,category,price_per_unit,quantity_purchased,cost_price,discount_applied,payment_method,customer_age_group,customer_gender,store_location,sales_rep
 596875d9-4ad0-4188-86fc-930a0283d228,7/16/2025,Canada,295dceba-6976-4206-8460-38da4be04f88,Camera,Clothing,459.35,4,339.05,80.72,Mobile Payment,Senior,Other,Montreal,Leonard Cuevas
 9e9fc769-09f7-47a7-bac6-df435a615ddb,9/8/2025,Canada,84d0acf6-10c4-41ef-b95e-6121d3ad2abe,Return,Electronics,122.03,6,105.56,13.79,Mobile Payment,Young,Male,Toronto,Jessica Fox
 7c2aaf34-c888-47bb-9eb5-6f91abcb4795,7/8/2025,Canada,40c24b25-986f-497e-8428-c60638079ba3,Church,Toys,116.68,3,83.96,7.41,Mobile Payment,Young,Female,Vancouver,Michelle Garcia
